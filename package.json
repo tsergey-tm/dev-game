@@ -1,54 +1,54 @@
 {
-  "name": "dev-game",
-  "version": "0.1.0",
-  "homepage": ".",
-  "private": true,
-  "dependencies": {
-    "@hello-pangea/dnd": "^18.0.1",
-    "@react-hook/window-size": "^3.1.1",
-    "@types/node": "^25.6.0",
-    "@types/react": "^19.2.14",
-    "@types/react-dom": "^19.2.3",
-    "@types/react-modal": "^3.16.3",
-    "react": "^19.2.5",
-    "react-dom": "^19.2.5",
-    "react-full-screen": "^1.1.1",
-    "react-modal": "^3.16.3",
-    "react-router": "^7.14.2",
-    "react-switch": "^7.1.0",
-    "typescript": "^6.0.3"
-  },
-  "scripts": {
-    "dev": "vite",
-    "build": "vite build",
-    "deploy": "vite build && gh-pages -d build",
-    "preview": "vite preview",
-    "audit": "better-npm-audit audit -p",
-    "test": "jest"
-  },
-  "browserslist": {
-    "production": [
-      ">0.2%",
-      "not dead",
-      "not op_mini all"
-    ],
-    "development": [
-      "last 1 chrome version",
-      "last 1 firefox version",
-      "last 1 safari version"
-    ]
-  },
-  "devDependencies": {
-    "@dotenvx/dotenvx": "^1.64.0",
-    "@types/jest": "^30.0.0",
-    "@vitejs/plugin-react": "^6.0.1",
-    "better-npm-audit": "^3.11.0",
-    "gh-pages": "^6.3.0",
-    "jest": "^30.3.0",
-    "jest-environment-jsdom": "^30.3.0",
-    "ts-jest": "^29.4.9",
-    "ts-node": "^10.9.2",
-    "vite": "^8.0.10",
-    "vite-plugin-svgr": "^5.2.0"
-  }
+    "name": "dev-game",
+    "version": "0.1.0",
+    "homepage": ".",
+    "private": true,
+    "dependencies": {
+        "@hello-pangea/dnd": "^18.0.1",
+        "@react-hook/window-size": "^3.1.1",
+        "@types/node": "^25.6.0",
+        "@types/react": "^19.2.14",
+        "@types/react-dom": "^19.2.3",
+        "@types/react-modal": "^3.16.3",
+        "react": "^19.2.5",
+        "react-dom": "^19.2.5",
+        "react-full-screen": "^1.1.1",
+        "react-modal": "^3.16.3",
+        "react-router": "^7.15.0",
+        "react-switch": "^7.1.0",
+        "typescript": "^6.0.3"
+    },
+    "scripts": {
+        "dev": "vite",
+        "build": "vite build",
+        "deploy": "vite build && gh-pages -d build",
+        "preview": "vite preview",
+        "audit": "better-npm-audit audit -p",
+        "test": "jest"
+    },
+    "browserslist": {
+        "production": [
+            ">0.2%",
+            "not dead",
+            "not op_mini all"
+        ],
+        "development": [
+            "last 1 chrome version",
+            "last 1 firefox version",
+            "last 1 safari version"
+        ]
+    },
+    "devDependencies": {
+        "@dotenvx/dotenvx": "^1.64.0",
+        "@types/jest": "^30.0.0",
+        "@vitejs/plugin-react": "^6.0.1",
+        "better-npm-audit": "^3.11.0",
+        "gh-pages": "^6.3.0",
+        "jest": "^30.3.0",
+        "jest-environment-jsdom": "^30.3.0",
+        "ts-jest": "^29.4.9",
+        "ts-node": "^10.9.2",
+        "vite": "^8.0.10",
+        "vite-plugin-svgr": "^5.2.0"
+    }
 }
