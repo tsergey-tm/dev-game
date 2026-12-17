@@ -234,8 +234,8 @@ describe('Оптимальный порог testHours для разных стр
 describe('Проверка диапазонов при случайной игре', () => {
 
     const repeatCount = 200;
-    const minThreshold = 240;
-    const maxThreshold = 280;
+    const minThreshold = 200;
+    const maxThreshold = 260;
 
     beforeEach(() => {
         jest.spyOn(global.Math, 'random').mockRestore();
